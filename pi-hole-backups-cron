@@ -1,0 +1,10 @@
+/opt/pi-hole-backups/cron-output.log {
+    weekly
+    maxsize 10M
+    rotate 10
+    compress
+    delaycompress
+    missingok
+    notifempty
+    copytruncate
+}
